@@ -6,6 +6,9 @@ on:
 
 name: Package
 
+permissions:
+  contents: write
+
 jobs:
   package:
     name: Package distribution files
